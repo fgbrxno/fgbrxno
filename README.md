@@ -62,6 +62,7 @@ Sou apaixonado por tecnologia e atualmente estou cursando Ánalise e Desenvolvim
  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
 
 <br/>
+<br/>
 
 <img 
       align="left" 
